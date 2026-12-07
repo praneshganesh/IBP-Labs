@@ -167,6 +167,16 @@ export default function SaaviPrivacyPolicy() {
           that home and their record stays.
         </p>
         <p>
+          No longer have the app? See{" "}
+          <a
+            href="/saavi/delete-account"
+            className="text-accent underline underline-offset-2"
+          >
+            ibp-labs.com/saavi/delete-account
+          </a>{" "}
+          to ask us to delete it by email, and for what we delete and keep.
+        </p>
+        <p>
           Deleting the account does not cancel an Apple subscription. Cancel
           that in iOS Settings → Apple ID → Subscriptions.
         </p>
