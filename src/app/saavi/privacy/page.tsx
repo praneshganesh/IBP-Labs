@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function SaaviPrivacyPolicy() {
   return (
-    <LegalPage title="Privacy Policy — Saavi" effectiveDate="10 October 2026">
+    <LegalPage title="Privacy Policy — Saavi" effectiveDate="7 December 2026">
       <LegalSection title="Who we are">
         <p>
           Saavi is published by IBP Labs LLC (&quot;IBP Labs&quot;,
@@ -52,10 +52,12 @@ export default function SaaviPrivacyPolicy() {
       <LegalSection title="Your account">
         <p>
           The first time you open Saavi we create a temporary account so the
-          app can sync. Sign in with Apple replaces that with an Apple
-          identity, including a private relay email if you choose Hide My
-          Email. We store that identity to restore your data and subscription
-          on another phone. We do not ask you to create a password.
+          app can sync. Signing in replaces that with a lasting identity: Sign
+          in with Apple on iPhone, which can use a private relay email if you
+          choose Hide My Email, or Sign in with Google on Android, which gives
+          us your Google account&apos;s name and email address. We store that
+          identity to restore your data and subscription on another phone. We
+          do not ask you to create a password.
         </p>
       </LegalSection>
 
@@ -73,15 +75,18 @@ export default function SaaviPrivacyPolicy() {
       <LegalSection title="How we collect it, and what we use it for">
         <p>
           You give us this by typing it, by using the camera, or by choosing a
-          photo or PDF. Sign in with Apple gives us an Apple identity and, if
-          you allow it, an email address.
+          photo or PDF, or by speaking to Talk. Sign in with Apple gives us an
+          Apple identity and, if you allow it, an email address. Sign in with
+          Google gives us a Google identity, your name, and your email
+          address.
         </p>
         <p>
           The camera, photo library, and microphone are used only when you
-          capture or talk. You can turn that access off in iOS Settings, and
-          Saavi still works without it. Speech recognition, Face ID, and
-          on-device text reading stay on the phone. Reminders are scheduled on
-          the device.
+          capture or talk. You can turn that access off in your phone&apos;s
+          settings (iOS Settings, or Android Settings → Apps → Saavi →
+          Permissions), and Saavi still works without it. Face ID or
+          fingerprint app lock and on-device text reading stay on the phone.
+          Reminders are scheduled on the device.
         </p>
         <p>
           We use this data to keep your record, sync it to your account,
@@ -93,20 +98,34 @@ export default function SaaviPrivacyPolicy() {
 
       <LegalSection title="Talk, Ask, and Identify">
         <p>
-          A Talk turn, an Ask message, or a photo you choose to Identify is
-          sent to Saavi&apos;s server and then to OpenAI so it can answer.
-          Talk and Ask send the message plus a short summary of names, rooms,
-          and dates already in your record. Your photo library is not scanned
-          in the background. Speech recognition and on-device text reading
-          stay on the phone.
+          An Ask message, a typed or transcribed Talk turn, or a photo you
+          choose to Identify is sent to Saavi&apos;s server and then to OpenAI
+          so it can answer. Talk and Ask send the message plus a short summary
+          of names, rooms, and dates already in your record.
+        </p>
+        <p>
+          When Talk uses the natural voice, your voice is streamed from the
+          phone directly to OpenAI for the length of the conversation, and
+          OpenAI&apos;s spoken reply streams back. Saavi&apos;s server sets up
+          each call and records how long it lasted and what it cost, but does
+          not receive or store the audio.
+        </p>
+        <p>
+          Turning speech into text uses your phone&apos;s speech service:
+          Apple&apos;s on iPhone and Google&apos;s on Android. Depending on
+          your phone, that service may process the audio on the device or send
+          it to Apple or Google, under their privacy policies. Your photo
+          library is not scanned in the background, and on-device text reading
+          stays on the phone.
         </p>
       </LegalSection>
 
       <LegalSection title="Subscriptions">
         <p>
-          Apple charges for Pro through the App Store. RevenueCat tells us
-          whether the subscription is active so the app and the server can
-          apply your plan. We do not receive your card number.
+          Apple charges for Pro through the App Store on iPhone, and Google
+          charges through Google Play on Android. RevenueCat tells us whether
+          the subscription is active so the app and the server can apply your
+          plan. We do not receive your card number.
         </p>
       </LegalSection>
 
@@ -122,11 +141,17 @@ export default function SaaviPrivacyPolicy() {
           </li>
           <li>
             <strong className="text-foreground">Our server and OpenAI</strong>{" "}
-            handle Talk, Ask, and Identify requests you start.
+            handle Talk, Ask, and Identify requests you start, including the
+            natural-voice audio.
           </li>
           <li>
             <strong className="text-foreground">Apple</strong> handles Sign in
-            with Apple and App Store payment.
+            with Apple, App Store payment, and speech recognition on iPhone.
+          </li>
+          <li>
+            <strong className="text-foreground">Google</strong> handles Sign
+            in with Google, Google Play payment, and speech recognition on
+            Android.
           </li>
           <li>
             <strong className="text-foreground">RevenueCat</strong> reports
@@ -143,11 +168,15 @@ export default function SaaviPrivacyPolicy() {
       <LegalSection title="How long we keep it">
         <p>
           We keep the record for as long as the account exists. Talk, Ask, and
-          Identify requests are sent so that turn can be answered.
+          Identify requests are sent so that turn can be answered; Saavi does
+          not keep the audio, and OpenAI may keep API requests for up to 30
+          days to monitor for abuse, under its API data policy. Usage counts
+          for Talk and Ask, such as minutes and cost, with no content, are kept
+          for up to 90 days for billing and to prevent abuse.
         </p>
         <p>
           You can take consent back by turning off camera, photo, microphone,
-          or speech access in iOS Settings. You can delete the account in the
+          or speech access in your phone&apos;s settings. You can delete the account in the
           app, as described below. You can also email{" "}
           <a
             href="mailto:hello@ibp-labs.com"
@@ -177,8 +206,10 @@ export default function SaaviPrivacyPolicy() {
           to ask us to delete it by email, and for what we delete and keep.
         </p>
         <p>
-          Deleting the account does not cancel an Apple subscription. Cancel
-          that in iOS Settings → Apple ID → Subscriptions.
+          Deleting the account does not cancel a subscription. On iPhone,
+          cancel in Settings → your name → Subscriptions. On Android, cancel in
+          Google Play → Profile → Payments and subscriptions →
+          Subscriptions.
         </p>
       </LegalSection>
 
